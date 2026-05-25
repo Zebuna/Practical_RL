@@ -1,4 +1,5 @@
 ## Materials:
+
 * [__Lecture slides__](https://yadi.sk/i/-EUHXUXOTC5t9Q)
 * __Russian:__
   * Intro to RL - [video](https://yadi.sk/i/HpRw6zYv3SPmFf)

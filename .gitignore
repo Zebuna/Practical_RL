@@ -7,6 +7,15 @@ node_modules
 *~
 *.swp
 
+# local additions: solution backups, scratch tests, virtual env, recorded videos
+*.bak
+_smoke_test.py
+_*_test.py
+_hw*_test.py
+_mc_test.py
+.venv/
+week06_policy_based/videos/
+
 
 
 env.sh
